@@ -42,7 +42,7 @@ No new paid model calls, credential reads, live-case edits or dashboard restarts
 were performed. The local Mac uses the documented macOS 13 ORT profile; Docker CI
 rebuilds with the project's Linux dependency lock, runs the suite and conformance
 CLI without network, then checks dashboard health. Read the exact candidate/main
-result in [GitHub Actions](https://github.com/DhruvRawat418/Assignment7_taxsystem/actions).
+result in [GitHub Actions](https://github.com/DhruvRawat418/SilverFile_taxsystem/actions).
 
 An independent AI code review found no Critical or Important issues and confirmed
 ancestor history and packaging. Its targeted run passed 61 tests/207 subtests and
@@ -71,4 +71,4 @@ fields remain blank. Nothing is filed and no tax advice is provided.
 Yong used OpenAI Codex for this integration, compatibility fixes, tests, review and
 documentation. Jijuan's original Guardrails implementation and Claude disclosure
 are retained; existing agents remain credited to their authors. See
-[team disclosure](AI_DISCLOSURE.md) and [Guardrails disclosure](AI_DISCLOSURE_GUARDRAILS.md).
+[combined team disclosure](AI_DISCLOSURE.md).

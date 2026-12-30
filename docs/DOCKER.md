@@ -14,21 +14,18 @@ no upload symlink exception was added. Do not put keys in image/build arguments.
 The upstream Linux validation below applies to Xiaolong's original snapshot.
 The browser-extended runtime at commit `6fe6c58` subsequently passed the complete
 Linux GitHub Actions build, dependency check, offline tests and dashboard health:
-[Docker CI run 40782142415](https://github.com/DhruvRawat418/Assignment7_taxsystem/actions/runs/40782142415).
+[Docker CI run 40782142415](https://github.com/DhruvRawat418/SilverFile_taxsystem/actions/runs/40782142415).
 This macOS workstation has no local Docker engine. The team should rebuild after
 any later runtime merge and still perform both live-key demos before release.
-Use `dhruv/submission-integration` when cloning the browser extension. After starting,
-click **New case**; the old CLI creation instructions below are optional.
+For the current setup, follow the [Docker quick start](DOCKER_QUICKSTART.md).
 
-# Run SilverFile with Docker
-
-Run commands from the repository root on the `dhruv/submission-integration` branch. Install Docker Desktop (macOS/Windows) or Docker Engine with the Compose plugin (Linux). In GitHub Codespaces, use the terminal in this repository. Check that `docker info` and `docker compose version` succeed.
+## Download SilverFile
 
 For a fresh checkout:
 
 ```sh
-git clone --branch dhruv/submission-integration https://github.com/DhruvRawat418/Assignment7_taxsystem.git
-cd Assignment7_taxsystem
+git clone --branch main https://github.com/DhruvRawat418/SilverFile_taxsystem.git
+cd SilverFile_taxsystem
 ```
 
 The image contains Python 3.12, the integrated agents, local OCR, the MCP calculation server, PDF template, and Streamlit dashboard. The MCP server runs as a child process inside the same container. No separate MCP service is needed.

@@ -23,22 +23,22 @@ The earlier CLI instructions below remain available for existing workflows.
 The `dhruv/submission-integration` update adds the staff workbench: search/status
 filters, direct attention links, and review/evidence/history tabs. Read the
 [dashboard guide and Docker handoff](docs/DASHBOARD_WORKBENCH.md) and
-[AI-use disclosure](docs/AI_DISCLOSURE_DASHBOARD.md). It retains the existing
+[AI-use disclosure](docs/AI_DISCLOSURE.md). It retains the existing
 saved-case correction, stop and verified draft export paths.
 
-Use this guide for the integrated app. The older README includes historical component/skeleton instructions; commands such as `python run.py` are not the entry point for this integrated demonstration.
+Use this guide for the integrated app. The synthetic CLI demos exercise orchestration separately from the dashboard.
 
 This is a local class-project draft-preparation system. It runs intake and a LangGraph agent workflow, exposes a Streamlit staff dashboard, and exports a reviewed 2025 Form 1040-SR draft plus its audit record. Nothing is filed.
 
 For a packaged Python/OCR/MCP environment, follow [Run with Docker](docs/DOCKER.md). The Docker setup uses the same application and preserves both databases across container recreation.
 
-## 1. Download the integration branch
+## 1. Download SilverFile
 
-Use the browser-extension branch for the complete browser flow. Dhruv's original integration remains its base:
+The main branch contains the integrated dashboard.
 
 ```sh
-git clone --branch main https://github.com/DhruvRawat418/Assignment7_taxsystem.git
-cd Assignment7_taxsystem
+git clone --branch main https://github.com/DhruvRawat418/SilverFile_taxsystem.git
+cd SilverFile_taxsystem
 ```
 
 If the repository is private, sign into GitHub with an account that has access. Alternatively, open the repository on GitHub, choose `main` in the branch selector, and choose Code > Download ZIP. Extract it and open the extracted folder in VS Code. Use the integrated main branch for the shared application.

@@ -10,8 +10,8 @@ Install and open Docker Desktop first. GitHub repository access and internet are
 required for the initial build. From a terminal:
 
 ```sh
-git clone --branch main https://github.com/DhruvRawat418/Assignment7_taxsystem.git
-cd Assignment7_taxsystem
+git clone --branch main https://github.com/DhruvRawat418/SilverFile_taxsystem.git
+cd SilverFile_taxsystem
 docker compose up -d --build --wait --wait-timeout 90
 ```
 

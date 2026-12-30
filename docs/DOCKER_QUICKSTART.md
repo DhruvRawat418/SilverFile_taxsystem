@@ -16,8 +16,8 @@ The key is not included. Nothing is filed with the IRS.
 Use the shared application on main:
 
 ```sh
-git clone --branch main https://github.com/DhruvRawat418/Assignment7_taxsystem.git
-cd Assignment7_taxsystem
+git clone --branch main https://github.com/DhruvRawat418/SilverFile_taxsystem.git
+cd SilverFile_taxsystem
 ```
 
 For a proposed update that has not been merged, use the branch explicitly named
