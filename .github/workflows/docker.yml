@@ -2,7 +2,7 @@ name: Docker offline checks
 
 on:
   push:
-    branches: [xiaolong/docker, yong/dashboard-security, "yong/review-*", "yong/final-*", dhruv/submission-integration, main]
+    branches: [docs/silverfile-walkthrough, xiaolong/docker, yong/dashboard-security, "yong/review-*", "yong/final-*", dhruv/submission-integration, main]
   pull_request:
 
 permissions:

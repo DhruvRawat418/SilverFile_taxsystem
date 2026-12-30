@@ -29,7 +29,8 @@ def test_readiness_is_configuration_not_a_claim_all_components_work():
     assert result.returncode == 0
     assert data["providers"]["rules"] == "not_configured"
     assert data["providers"]["adversarial_review"] == "not_configured"
-    assert data["providers"]["dashboard"] == "not_implemented"
+    assert data["providers"]["dashboard"] == "outside_cli"
+    assert data["providers"]["form_renderer"] == "outside_cli"
     assert data["production_ready"] is False
 
 
@@ -39,6 +40,7 @@ def test_labelled_demo_really_uses_mcp_and_audit_without_claiming_real_agents(fl
     assert result.returncode == 0, data
     assert data["status"] == "ready_for_human_review"
     assert data["mode"] == "synthetic"
+    assert data["form_renderer"] == data["dashboard"] == "outside_cli"
     assert data["llm_called"] is False and data["ocr_used"] is False
     assert set(data["test_only_providers"]) == {"intake", "rules", "extraction", "adversarial_review"}
     assert data["computation_tool_calls"] == 40

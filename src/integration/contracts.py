@@ -39,4 +39,4 @@ class Providers:
                 "extraction": "configured" if self.extraction else "existing_adapter",
                 "computation": "configured" if self.computation else "existing_mcp_adapter",
                 "deterministic_audit": "configured" if self.audit else "existing_mcp_adapter",
-                "dashboard": "not_implemented", "form_renderer": "not_implemented"}
+                "dashboard": "outside_cli", "form_renderer": "outside_cli"}

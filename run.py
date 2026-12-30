@@ -14,7 +14,7 @@ def summary(state):
                 computation_tool_calls=len(computation.get("tool_calls", [])),
                 audit_status=audit.get("status", "not_run"), audit_checks=len(audit.get("rechecks", [])),
                 draft_only=True, filed=False, production_ready=False,
-                form_renderer="not_implemented", dashboard="not_implemented")
+                form_renderer="outside_cli", dashboard="outside_cli")
 
 
 async def execute(args):
